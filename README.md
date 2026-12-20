@@ -8,6 +8,7 @@ Scored work from [DataDriven](https://datadriven.io/u/velvet_heron_6941), commit
 
 | Problem | Domain | Difficulty | Solved |
 |---|---|---|---|
+| [Second Purchase](./practice/sql/second-purchase) | SQL | Medium | 2026-12-20 |
 | [Best Day for Ad Revenue](./practice/sql/best-day-for-ad-revenue) | SQL | Medium | 2026-12-19 |
 
 <!-- datadriven:index:end -->
