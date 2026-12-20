@@ -8,6 +8,7 @@ Scored work from [DataDriven](https://datadriven.io/u/velvet_heron_6941), commit
 
 | Problem | Domain | Difficulty | Solved |
 |---|---|---|---|
+| [Batch Records](./practice/python/batch-records) | Python | Easy | 2026-12-20 |
 | [All Told](./practice/python/all-told) | Python | Easy | 2026-12-20 |
 | [The Same Few Hands](./practice/sql/the-same-few-hands) | SQL | Hard | 2026-12-20 |
 | [Second Purchase](./practice/sql/second-purchase) | SQL | Medium | 2026-12-20 |
