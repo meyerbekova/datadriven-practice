@@ -2,7 +2,7 @@
 
 *Money moves in a flood of small payments. Fewer names stand behind it than the traffic suggests.*
 
-[SQL · Hard · on DataDriven](https://datadriven.io/problems/the_same_few_hands)
+[SQL · Medium · on DataDriven](https://datadriven.io/problems/the_same_few_hands)
 
 ## How it went
 
