@@ -8,6 +8,7 @@ Scored work from [DataDriven](https://datadriven.io/u/velvet_heron_6941), commit
 
 | Problem | Domain | Difficulty | Solved |
 |---|---|---|---|
+| [Dictionary Key Intersection](./practice/python/dictionary-key-intersection) | Python | Easy | 2026-12-21 |
 | [High Water](./practice/python/high-water) | Python | Easy | 2026-12-21 |
 | [Corner to Corner](./practice/python/corner-to-corner) | Python | Easy | 2026-12-20 |
 | [Batch Records](./practice/python/batch-records) | Python | Easy | 2026-12-20 |
