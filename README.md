@@ -14,7 +14,7 @@ Scored work from [DataDriven](https://datadriven.io/u/velvet_heron_6941), commit
 | [Batch Records](./practice/python/batch-records) | Python | Easy | 2026-12-20 |
 | [All Told](./practice/python/all-told) | Python | Easy | 2026-12-20 |
 | [The Same Few Hands](./practice/sql/the-same-few-hands) | SQL | Medium | 2026-12-20 |
-| [Second Purchase](./practice/sql/second-purchase) | SQL | Medium | 2026-12-20 |
+| [The Second Time Around](./practice/sql/the-second-time-around) | SQL | Medium | 2026-12-20 |
 | [Best Day for Ad Revenue](./practice/sql/best-day-for-ad-revenue) | SQL | Medium | 2026-12-19 |
 
 <!-- datadriven:index:end -->
