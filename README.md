@@ -8,6 +8,7 @@ Scored work from [DataDriven](https://datadriven.io/u/velvet_heron_6941), commit
 
 | Problem | Domain | Difficulty | Solved |
 |---|---|---|---|
+| [The First Encounter](./practice/python/the-first-encounter) | Python | Easy | 2026-12-24 |
 | [Common Ground](./practice/python/common-ground) | Python | Easy | 2026-12-21 |
 | [High Water](./practice/python/high-water) | Python | Easy | 2026-12-21 |
 | [Corner to Corner](./practice/python/corner-to-corner) | Python | Easy | 2026-12-20 |
