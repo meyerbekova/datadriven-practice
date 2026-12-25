@@ -1,6 +1,6 @@
 # The Same Few Hands
 
-*Money moves in a flood of small payments. Fewer names stand behind it than the traffic suggests.*
+*There were never that many merchants*
 
 [SQL · Medium · on DataDriven](https://datadriven.io/problems/the_same_few_hands)
 
